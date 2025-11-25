@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/metodos-de-retiro",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a metodos-de-retiro",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/metodos-de-retiro.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://isproto.com/opiniones-retiro-1win/"
+    },
+    "homepage": "https://isproto.com/opiniones-retiro-1win/"
+}
